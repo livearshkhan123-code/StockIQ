@@ -1,0 +1,25 @@
+
+# help to not send the Target .idea node_module app.properties to the
+# github apikey and database password also;
+
+
+# Java / Spring Boot
+**/target/
+**/.idea/
+*.iml
+
+# React / Node
+**/node_modules/
+**/dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Application secrets
+backend/src/main/resources/application.properties
+
+# OS files
+.DS_Store
+Thumbs.db
